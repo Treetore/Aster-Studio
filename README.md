@@ -1,12 +1,14 @@
 # Aster Studio
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 > 面向单机工作站的本地 AI 视频 / 图像生成工作台：以用户自行安装的 ComfyUI 为推理后端，提供 Web 工作台、桌面启动器、MCP 接口、任务队列、资源守卫、模型目录与 ffmpeg 后期处理。
 
 - 社群反馈：**[QQ 群](https://qm.qq.com/q/Ww5b5dF5mO)** · [Issues](https://github.com/Treetore/Aster-Studio/issues)
 
 Aster Studio 是面向单台本地工作站的 AI 视频与图像生成工作台。项目以用户自行安装的 ComfyUI 为推理后端，提供 Web 工作台、桌面启动器、MCP 工具接口、任务队列、资源守卫、模型目录管理与 ffmpeg 后期处理能力。
 
-- 代码许可：Apache License 2.0（见 [LICENSE](LICENSE)）
+- 代码许可：MIT + NO CLAUDE License (MITNC-1.0，SPDX: `LicenseRef-MITNC-1.0`)（见 [LICENSE](LICENSE)）
 - 第三方组件与本项目不分发模型权重的声明：见 [NOTICE](NOTICE)
 - 当前版本：1.0.0，源码分发
 
@@ -237,9 +239,10 @@ python -m pytest comfy_mcp/tests -q
 
 ## 许可
 
-- 源代码：Apache License 2.0，全文见 [LICENSE](LICENSE)。
+- 源代码：MIT + NO CLAUDE License (MITNC-1.0)，全文见 [LICENSE](LICENSE)。
 - 第三方组件、模型权重不分发的声明与上游许可提示：见 [NOTICE](NOTICE)。
 - ComfyUI、模型权重、ffmpeg 与 AstrBot 均为外部组件，各自遵循其上游许可；使用者需自行遵守。
+- `MITNC-1.0` 是基于 MIT 的 source-available 许可（非 OSI 开源）：在 MIT 宽松条款基础上排除 Anthropic, PBC 及其关联方（含 Claude 系列与相关训练/抓取管线），并保留文本与数据挖掘权利；详见 [the-shop/mitnc](https://github.com/the-shop/mitnc)。仓库内 `optional/skills/handraw-style` 等第三方内容仍遵循其原始许可。
 
 
 ## 社群与反馈

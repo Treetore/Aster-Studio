@@ -163,6 +163,6 @@ astrbot_plugin_comfy_bridge/
 
 ## 九、许可与安全
 
-- 插件源码随主项目以 Apache License 2.0 提供（见项目根 [LICENSE](../../LICENSE)）；AstrBot 及其依赖遵循其自身许可。
+- 插件源码随主项目以 MIT + NO CLAUDE License (MITNC-1.0) 提供（见项目根 [LICENSE](../../LICENSE)）；AstrBot 及其依赖遵循其自身许可。
 - 令牌为 bearer 凭据：不要提交到版本库、不要粘贴到公开渠道；轮换方式见项目根 [SECURITY.md](../../SECURITY.md)。
 - 本目录中的地址、主机名与 IP 均为占位示例（`<BRIDGE_URL>`、`<BRIDGE_HOST>`、`203.0.113.10`），部署时需替换为实际值。

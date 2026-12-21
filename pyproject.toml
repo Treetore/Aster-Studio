@@ -8,7 +8,7 @@ version = "1.0.0"
 description = "Aster Studio - local ComfyUI (MiniMax H3 video) workspace with Web UI, desktop launcher and MCP tools"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "Apache-2.0" }
+license = { text = "LicenseRef-MITNC-1.0" }
 authors = [{ name = "Aster Studio" }]
 keywords = ["comfyui", "mcp", "text-to-video", "fastapi", "ffmpeg"]
 classifiers = [

@@ -11,9 +11,9 @@ Set-Location $Repo
 
 ## 1. 许可与法务
 
-- [ ] `LICENSE` 为 Apache License 2.0 全文，`END OF TERMS AND CONDITIONS` 与 `APPENDIX` 段落完整。
-- [ ] `NOTICE` 列出第三方组件（ComfyUI、Qwen、MiniMax H3、MOSS、ffmpeg）及其上游链接，并包含"不分发模型权重、用户须遵守上游模型许可"的声明。
-- [ ] `pyproject.toml` 的 `[project].license` 与 `LICENSE` 一致（当前仍为 `Proprietary`，发布前必须改为 Apache-2.0 表述或移除该字段）。
+- [ ] `LICENSE` 为 MIT + NO CLAUDE License (MITNC-1.0) 全文（`SPDX-License-Identifier: LicenseRef-MITNC-1.0`），`Section 2`（NO CLAUDE EXCLUSION）与免责声明完整。
+- [ ] `NOTICE` 列出第三方组件（ComfyUI、Qwen、MiniMax H3、MOSS、ffmpeg、handraw-style）及其上游链接/原许可，并包含"不分发模型权重、用户须遵守上游模型许可"的声明；第三方内容保留其原始许可。
+- [ ] `pyproject.toml` 的 `[project].license` 与 `LICENSE` 一致（当前为 `LicenseRef-MITNC-1.0`）。
 - [ ] 仓库内不存在 `*.safetensors`、`*.ckpt`、`*.pt`、`*.pth`、`*.gguf`、`*.mp4`、`*.webm`。
 - [ ] `data/`、`logs/`、`.env`、`backups/`、`dist/`、`bundle/` 未被跟踪（`data/.gitkeep` 除外）。
 

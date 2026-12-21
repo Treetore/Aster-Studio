@@ -1,10 +1,11 @@
 Aster Studio
 Copyright 2026 Aster Studio contributors
 
-Licensed under the Apache License, Version 2.0 (see LICENSE).
-The Apache-2.0 grant covers the source code of this repository. It does not
-cover model weights, model files, generated media, or third-party components
-listed below.
+Licensed under the MIT + NO CLAUDE License (MITNC-1.0) (see LICENSE).
+The MITNC-1.0 grant covers the source code of this repository, except the
+third-party components listed below, which remain under their own licenses.
+It does not cover model weights, model files, generated media, or third-party
+components listed below.
 
 --------------------------------------------------------------------------------
 Third-party components
@@ -55,6 +56,13 @@ Third-party components
    dependencies are not distributed with this repository. See the AstrBot
    project for its license terms.
 
+8. handraw-style (vendored skill content, optional/skills/handraw-style)
+   Upstream: https://github.com/yang0/handraw-style
+   License:  MIT with Attribution Requirement (see
+             optional/skills/handraw-style/LICENSE).
+   Usage:    packaged skill metadata/prompt assets; retained under its own
+             license and attribution terms.
+
 --------------------------------------------------------------------------------
 Model weights are NOT distributed
 --------------------------------------------------------------------------------
@@ -72,7 +80,7 @@ weights, checkpoints, LoRA files, VAEs, text encoders, or generated media.
 - Generated media inherits the constraints of the models used to generate it.
   Users are responsible for the rights and clearances of prompts and inputs
   they supply.
-- Nothing in the Apache-2.0 license for this repository grants any right to
+- Nothing in the MITNC-1.0 license for this repository grants any right to
   third-party model weights, trademarks, or provider services.
 
 Third-party names are used only to describe interoperability. All trademarks

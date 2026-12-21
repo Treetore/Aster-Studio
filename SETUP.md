@@ -233,4 +233,4 @@ python -m setup.models --download h3-base,h3-te,h3-vae
 
 ## 15. 许可
 
-源码遵循 Apache License 2.0（[LICENSE](LICENSE)）。仓库不分发模型权重；ComfyUI、模型、ffmpeg 与 AstrBot 各自遵循其上游许可，使用前请阅读 [NOTICE](NOTICE)。
+源码遵循 MIT + NO CLAUDE License (MITNC-1.0，SPDX: `LicenseRef-MITNC-1.0`)（[LICENSE](LICENSE)）；第三方组件（含 `optional/skills/handraw-style`）遵循各自原许可。仓库不分发模型权重；ComfyUI、模型、ffmpeg 与 AstrBot 各自遵循其上游许可，使用前请阅读 [NOTICE](NOTICE)。

@@ -6,6 +6,13 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
 this project adheres to semantic versioning for its public interface (HTTP API,
 MCP tool surface and CLI entry points).
 
+## [Unreleased]
+
+### Changed
+
+- 许可证由 Apache License 2.0 迁移为 MIT + NO CLAUDE License (MITNC-1.0)（SPDX: `LicenseRef-MITNC-1.0`）：更新 `LICENSE`、`NOTICE`、`README.md`、`pyproject.toml`、`docs/release/RELEASE_CHECKLIST.md` 与桥接插件 README。第三方组件（含 `optional/skills/handraw-style`）仍遵循各自原许可。
+- 说明：`MITNC-1.0` 是基于 MIT 的 source-available 许可（非 OSI 开源），在 MIT 宽松条款基础上排除 Anthropic, PBC 及其关联方；详见 `LICENSE` 与 <https://github.com/the-shop/mitnc>。
+
 ## [1.0.0]
 
 - 长片模块新增总时长设置，按 124 帧/段自动换算分段数；单段模式超时自动转分段。 - 2026-11-22
